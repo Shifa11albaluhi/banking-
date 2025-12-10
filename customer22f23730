@@ -1,10 +1,10 @@
 read current account
-
 if balance<=100, print " increase credit"
-
 else 
-
 print"  eligible for loan"
-
 endif
- 
+if customer is regular then 
+allow 2000 omr loan
+else
+no loan
+endif
